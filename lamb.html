@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eid ul Adha Mubarak</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #1a472a;
+      font-family: Georgia, serif;
+    }
+
+    .card {
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #f5c842;
+      font-size: 2.2rem;
+      margin-bottom: 4px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    }
+
+    .arabic {
+      color: #a8e6c0;
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    svg {
+      width: 520px;
+      max-width: 100%;
+      animation: graze 3s ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+
+    @keyframes graze {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+
+    @keyframes tailwag {
+      0%, 100% { transform: rotate(-15deg); }
+      50% { transform: rotate(14deg); }
+    }
+
+    @keyframes blink {
+      0%, 88%, 100% { transform: scaleY(1); }
+      93% { transform: scaleY(0.08); }
+    }
+
+    @keyframes earwag {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-16deg); }
+    }
+
+   
+
+    .tail {
+      transform-origin: 195px 285px;
+      animation: tailwag 1.2s ease-in-out infinite;
+    }
+
+    .ear {
+      transform-origin: 460px 215px;
+      animation: earwag 2.5s ease-in-out infinite;
+    }
+
+    .eye {
+      transform-origin: 505px 262px;
+      animation: blink 5s ease-in-out infinite;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Eid ul Adha Mubarak</h1>
+    <p class="arabic">عيد الأضحى مبارك</p>
+
+    <svg viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- TAIL -->
+      <g class="tail">
+        <ellipse cx="195" cy="285" rx="26" ry="18" fill="#c8c0a8" transform="rotate(-30,195,285)"/>
+        <ellipse cx="195" cy="285" rx="15" ry="11" fill="#b0a890" transform="rotate(-30,195,285)"/>
+      </g>
+
+      <!-- BODY base -->
+      <ellipse cx="340" cy="308" rx="162" ry="98" fill="#d8d0c0"/>
+
+      <!-- Fluffy wool bumps -->
+      <circle cx="215" cy="272" r="56" fill="#d8d0c0"/>
+      <circle cx="263" cy="247" r="59" fill="#d8d0c0"/>
+      <circle cx="320" cy="234" r="61" fill="#d8d0c0"/>
+      <circle cx="380" cy="238" r="58" fill="#d8d0c0"/>
+      <circle cx="428" cy="260" r="51" fill="#d8d0c0"/>
+
+      <!-- Wool shading layer -->
+      <circle cx="240" cy="260" r="40" fill="#c8c0b0"/>
+      <circle cx="292" cy="244" r="42" fill="#c8c0b0"/>
+      <circle cx="348" cy="238" r="40" fill="#c8c0b0"/>
+      <circle cx="404" cy="250" r="36" fill="#c8c0b0"/>
+      <ellipse cx="308" cy="298" rx="36" ry="22" fill="#b8b0a0" opacity="0.6"/>
+      <ellipse cx="382" cy="282" rx="28" ry="18" fill="#b8b0a0" opacity="0.5"/>
+
+      <!-- Wool curl lines -->
+      <path d="M225,278 Q237,266 249,278" fill="none" stroke="#a09888" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M268,257 Q281,245 294,257" fill="none" stroke="#a09888" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M314,249 Q328,237 342,249" fill="none" stroke="#a09888" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M358,251 Q372,240 386,251" fill="none" stroke="#a09888" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M248,298 Q261,287 274,298" fill="none" stroke="#a09888" stroke-width="2" stroke-linecap="round"/>
+      <path d="M338,272 Q351,261 364,272" fill="none" stroke="#a09888" stroke-width="2" stroke-linecap="round"/>
+      <path d="M394,272 Q407,262 420,272" fill="none" stroke="#a09888" stroke-width="2" stroke-linecap="round"/>
+      <path d="M195,305 Q207,295 219,305" fill="none" stroke="#a09888" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M288,318 Q300,308 312,318" fill="none" stroke="#a09888" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- NECK -->
+      <path d="M438,294 Q464,278 470,257 Q468,238 449,236 Q428,238 424,260" fill="#a07850"/>
+
+      <!-- HEAD -->
+      <ellipse cx="492" cy="267" rx="51" ry="45" fill="#a07850"/>
+
+      <!-- Muzzle -->
+      <ellipse cx="522" cy="287" rx="25" ry="19" fill="#8a6040"/>
+
+      <!-- Nostrils -->
+      <ellipse cx="530" cy="289" rx="5.5" ry="4" fill="#5a3020"/>
+      <ellipse cx="521" cy="292" rx="4" ry="3" fill="#5a3020"/>
+
+      <!-- Smile -->
+      <path d="M513,296 Q522,304 531,296" fill="none" stroke="#5a3020" stroke-width="2.5" stroke-linecap="round"/>
+
+      <!-- EAR -->
+      <g class="ear">
+        <ellipse cx="460" cy="228" rx="17" ry="27" fill="#a07850" transform="rotate(-15,460,228)"/>
+        <ellipse cx="460" cy="228" rx="9" ry="17" fill="#d06878" transform="rotate(-15,460,228)"/>
+      </g>
+
+      <!-- HORNS -->
+      <path d="M468,222 Q461,192 475,178 Q483,196 474,218" fill="#c89840"/>
+      <path d="M476,219 Q474,196 488,184 Q491,202 481,217" fill="#a07828"/>
+
+      <!-- EYE -->
+      <g class="eye">
+        <ellipse cx="505" cy="263" rx="13" ry="14" fill="#ffffff"/>
+        <circle cx="508" cy="265" r="8" fill="#1a1008"/>
+        <circle cx="504" cy="261" r="3" fill="white"/>
+        <path d="M493,256 Q505,249 517,256" fill="none" stroke="#1a1008" stroke-width="3" stroke-linecap="round"/>
+        <line x1="496" y1="252" x2="494" y2="246" stroke="#1a1008" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="503" y1="250" x2="502" y2="244" stroke="#1a1008" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="510" y1="250" x2="510" y2="244" stroke="#1a1008" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="516" y1="252" x2="519" y2="247" stroke="#1a1008" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Rosy cheek -->
+      <ellipse cx="496" cy="281" rx="14" ry="9" fill="#e05070" opacity="0.35"/>
+
+      <!-- LEGS — back pair -->
+      <rect x="216" y="378" width="30" height="72" rx="12" fill="#7a5838"/>
+      <rect x="254" y="381" width="30" height="69" rx="12" fill="#6a4828"/>
+
+      <!-- LEGS — front pair -->
+      <rect x="388" y="375" width="30" height="74" rx="12" fill="#7a5838"/>
+      <rect x="425" y="378" width="30" height="71" rx="12" fill="#6a4828"/>
+
+      <!-- HOOVES -->
+      <rect x="216" y="442" width="30" height="15" rx="7" fill="#2a1808"/>
+      <rect x="254" y="442" width="30" height="14" rx="7" fill="#2a1808"/>
+      <rect x="388" y="441" width="30" height="15" rx="7" fill="#2a1808"/>
+      <rect x="425" y="441" width="30" height="14" rx="7" fill="#2a1808"/>
+
+     
+
+      <!-- Ground shadow -->
+      <ellipse cx="330" cy="458" rx="210" ry="12" fill="#0d2e18" opacity="0.5"/>
+
+    </svg>
+  </div>
+
+</body>
+</html>
